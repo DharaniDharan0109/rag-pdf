@@ -1,0 +1,10 @@
+pymupdf
+pytesseract
+Pillow
+weaviate-client
+openai
+python-multipart
+camelot-py[cv]     # optional but recommended for tables
+pandas             # camelot depends on pandas
+ghostscript        # required by camelot for parsing PDFs
+opencv-python      # camelot[cv] backend
